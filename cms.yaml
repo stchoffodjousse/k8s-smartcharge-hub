@@ -4,13 +4,11 @@ metadata:
   name: cms
   namespace: smartcharge
 spec:
-  type: NodePort
   selector:
     app: cms
   ports:
     - port: 8081
       targetPort: 8081
-      nodePort: 30081
 ---
 apiVersion: apps/v1
 kind: Deployment
